@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Programs | Fatma College of Professional Sciences (FCPS)</title>
+  <meta name="description" content="Explore undergraduate degrees, associate programs, and clinical diplomas at FCPS Kabal, Swat across Allied Health Sciences, Computing &amp; IT, and Management Sciences.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/fcps-crest.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="academics">
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <div class="page-banner__inner">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span>Academics</span>
+          </nav>
+          <h1 class="page-banner__title">Academic Faculties &amp; Programs</h1>
+          <p class="page-banner__lead">
+            Structured degree, associate, and diploma pathways crafted to build clinical precision, technological competence, and ethical leadership.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Catalog -->
+    <section class="section section--grey">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-tabs" role="tablist" aria-label="Filter programs by faculty">
+            <button type="button" class="filter-tab is-active" data-filter="all">All Programs</button>
+            <button type="button" class="filter-tab" data-filter="health">Allied Health Sciences</button>
+            <button type="button" class="filter-tab" data-filter="computing">Computing &amp; IT</button>
+            <button type="button" class="filter-tab" data-filter="business">Management Sciences</button>
+            <button type="button" class="filter-tab" data-filter="diploma">Diplomas &amp; F.Sc</button>
+          </div>
+
+          <div class="search-input-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" id="program-search" class="search-input" placeholder="Search degree or diploma..." aria-label="Search academic programs">
+          </div>
+        </div>
+
+        <div class="cards-grid" id="programs-grid" data-mode="all"></div>
+
+        <div id="programs-empty" class="form-card" style="display:none;text-align:center;margin-top:1.5rem;">
+          <h3 style="font-family:var(--font-serif);font-size:1.4rem;margin-bottom:0.5rem;">No Matching Programs Found</h3>
+          <p style="color:var(--color-text-muted);">Try clearing your search filter or selecting "All Programs" above.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Calendar & Quality Standards -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Academic Structure</span>
+          <h2 class="section-title">Semester System &amp; Assessment Standards</h2>
+          <p class="section-lead">All undergraduate tracks follow structured semester scheduling with midterms, practical vivas, and final comprehensive evaluations.</p>
+        </div>
+
+        <div class="data-table-wrap reveal">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Academic Milestone</th>
+                <th>Fall Session</th>
+                <th>Spring Session</th>
+                <th>Key Details</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Admissions &amp; Merit Lists</strong></td>
+                <td>August – September</td>
+                <td>January – February</td>
+                <td>Document verification &amp; scholarship tier allocation</td>
+              </tr>
+              <tr>
+                <td><strong>Orientation &amp; Classes Begin</strong></td>
+                <td>First Week of October</td>
+                <td>First Week of March</td>
+                <td>Departmental induction, lab safety &amp; LMS onboarding</td>
+              </tr>
+              <tr>
+                <td><strong>Mid-Semester Examinations</strong></td>
+                <td>Late November</td>
+                <td>Late April</td>
+                <td>Written theory + practical skill check-offs</td>
+              </tr>
+              <tr>
+                <td><strong>Final Exams &amp; Clinical Vivas</strong></td>
+                <td>Late January</td>
+                <td>Late June</td>
+                <td>External/internal evaluations &amp; clinical logbook review</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

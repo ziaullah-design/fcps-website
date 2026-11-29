@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 132" fill="none" role="img" aria-label="Fatma College of Professional Sciences Crest">
+  <!-- Outer Shield -->
+  <path d="M12 14C12 10.6863 14.6863 8 18 8H102C105.314 8 108 10.6863 108 14V64C108 94.5 76.5 115.8 60 124C43.5 115.8 12 94.5 12 64V14Z" fill="#701D32" stroke="#C9A45C" stroke-width="3.5"/>
+  <!-- Inner Shield Rule -->
+  <path d="M20 18C20 16.3431 21.3431 15 23 15H97C98.6569 15 100 16.3431 100 18V63C100 88.8 73.5 107.2 60 114.6C46.5 107.2 20 88.8 20 63V18Z" stroke="#C9A45C" stroke-width="1.25" stroke-opacity="0.75"/>
+  <!-- Mountain Peaks (Swat Valley) -->
+  <path d="M30 56L46 37L58 50L71 33L90 56H30Z" fill="#C9A45C" fill-opacity="0.22" stroke="#C9A45C" stroke-width="1.75" stroke-linejoin="round"/>
+  <!-- Open Academic Book -->
+  <path d="M33 66C33 64 43 62 60 68C77 62 87 64 87 66V87C87 87 76 83.5 60 90C44 83.5 33 87 33 87V66Z" fill="#FFFFFF" stroke="#C9A45C" stroke-width="1.75" stroke-linejoin="round"/>
+  <path d="M60 68V90" stroke="#701D32" stroke-width="1.75"/>
+  <!-- Book Text Lines -->
+  <path d="M40 72C45 71 50 72 54 73.5M40 78C45 77 50 78 54 79.5M80 72C75 71 70 72 66 73.5M80 78C75 77 70 78 66 79.5" stroke="#701D32" stroke-width="1.35" stroke-linecap="round"/>
+  <!-- Top Star / Torch Spark -->
+  <path d="M60 21L62.2 26.2L67.8 26.7L63.5 30.4L64.8 35.9L60 32.9L55.2 35.9L56.5 30.4L52.2 26.7L57.8 26.2L60 21Z" fill="#C9A45C"/>
+  <!-- Bottom Ribbon Accent -->
+  <path d="M45 99H75" stroke="#C9A45C" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
